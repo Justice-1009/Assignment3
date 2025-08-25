@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Responsive Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">Justice Narzary</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+
+    <header id="profile-header">
+        <h1>Justice Narzary</h1>
+        <img src="justice passport.jpg" alt="Your profile picture" width="200">
+    </header>
+
+    <section class="section" id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Justice Narzary, a computer science student passionate about web development and AI.
+        </p>
+    </section>
+
+    <section class="section" id="hobbies">
+        <h2>Hobbies and Interests</h2>
+        <ul>
+            <li>Football</li>
+            <li>Traveling</li>
+            <li>Drawing</li>
+        </ul>
+    </section>
+
+    <section class="section" id="education">
+        <h2>Education</h2>
+        <ol>
+            <li>School: Jawahar Navodaya Vidyalaya, Kokrajhar</li>
+            <li>Currently pursuing B.Tech at Central Institute of Technology</li>
+        </ol>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Connect with Me</h2>
+        <p>
+            Visit my <a href="https://github.com/yourusername" target="_blank">GitHub profile</a>.
+        </p>
+    </section>
+
+    <!-- JavaScript for Hamburger Toggle -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
